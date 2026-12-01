@@ -34,7 +34,8 @@
   /* nav */
   .nav { position: fixed; inset: 0 0 auto 0; z-index: 50; display: flex; align-items: center; justify-content: space-between; padding: 14px var(--gut); transition: background .3s; }
   .nav.solid { background: rgba(7,11,31,.92); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
-  .nav .logo { font-family: var(--head); font-weight: 900; font-size: 22px; letter-spacing: .02em; text-decoration: none; }
+  .nav .logo { display: block; line-height: 0; }
+  .nav .logo img { height: 30px; width: auto; }
   .nav ul { display: none; list-style: none; gap: 26px; }
   .nav ul a { text-decoration: none; font-family: var(--lab); font-size: 10.5px; letter-spacing: .18em; color: #dfe4ff; }
   .nav ul a:hover { color: var(--or); }
@@ -156,6 +157,7 @@
 
   @media (min-width: 820px) {
     :root { --gut: 40px; }
+    .nav .logo img { height: 36px; }
     .nav ul { display: flex; }
     .hero picture img { object-position: 50% 45%; }
     .hero h1 { font-size: clamp(110px, 11vw, 150px); }
@@ -177,7 +179,7 @@
 <body>
 
 <nav class="nav" id="nav">
-  <a class="logo" href="#top">KKONTHAT</a>
+  <a class="logo" href="#top" aria-label="DJ KKONTHAT home"><img src="img/logo.png" alt="KKONTHAT"></a>
   <ul>
     <li><a href="#artist">ARTIST</a></li>
     <li><a href="#sound">SOUND</a></li>
