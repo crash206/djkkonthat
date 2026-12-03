@@ -47,7 +47,7 @@
   /* hero */
   .hero { position: relative; min-height: 100svh; display: flex; align-items: flex-end; overflow: hidden; }
   .hero picture, .hero picture img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-  .hero picture img { object-position: 50% 30%; animation: drift 24s ease-in-out infinite alternate; }
+  .hero picture img { object-position: 50% 0%; animation: drift 24s ease-in-out infinite alternate; }
   @keyframes drift { from { transform: scale(1.04); } to { transform: scale(1.12) translateY(-1.5%); } }
   .hero::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(7,11,31,.35) 0%, rgba(7,11,31,0) 30%, rgba(7,11,31,.55) 62%, var(--bg) 100%); }
   .hero .in { position: relative; z-index: 2; width: 100%; padding-bottom: 56px; }
@@ -193,7 +193,7 @@
 <header class="hero" id="top">
   <picture>
     <source media="(min-width: 820px)" srcset="img/bcn_07.jpg">
-    <img src="img/bcn_12.jpg" alt="DJ KKONTHAT in his skull mask at the decks, Razzmatazz Barcelona">
+    <img src="img/hero_m_03.jpg" alt="DJ KKONTHAT in the skull mask, hands up at the decks, Razzmatazz Barcelona">
   </picture>
   <div class="wrap in">
     <h1><span>DJ</span><span>KKON<span class="o" style="display:inline">THAT</span></span></h1>
