@@ -161,6 +161,12 @@
   .gallery img { width: 100%; height: 100%; object-fit: cover; }
   .gal-cap { display: flex; justify-content: space-between; margin-top: 8px; gap: 10px; }
 
+  /* press */
+  .press-note { font-size: 15px; color: var(--mut); margin: -14px 0 26px; max-width: 760px; }
+  .press-note b { font-family: var(--lab); font-size: 10px; letter-spacing: .16em; color: var(--or); display: block; margin-bottom: 6px; font-weight: 400; }
+  .press .show h3 { font-family: var(--body, inherit); font-weight: 700; font-size: 20px; line-height: 1.35; }
+  .press .show .tr { font-size: 13px; font-style: italic; }
+  .press .show cite { font-style: normal; }
   /* shows */
   .shows { display: grid; gap: 22px; }
   .show { background: var(--panel); border: 1px solid var(--line); }
@@ -258,6 +264,7 @@ document.addEventListener('click',function(e){
     <li><a href="#sound">SOUND</a></li>
     <li><a href="#live">LIVE</a></li>
     <li><a href="#shows">SHOWS</a></li>
+    <li><a href="#press">PRESS</a></li>
   </ul>
   <div class="nr"><a class="lang" href="/" hreflang="en" lang="en">EN</a><a class="btn" href="#contact">섭외 문의</a></div>
 </nav>
@@ -430,10 +437,26 @@ document.addEventListener('click',function(e){
   </div>
 </section>
 
-<!-- 05 CONTACT -->
+<!-- 05 PRESS -->
+<section class="s press" id="press">
+  <div class="wrap">
+    <div class="shead"><span class="lab n">05</span><h2>PRESS</h2></div>
+    <p class="press-note"><b>언론 보도</b>국내 언론사가 실은 기사와 원문 링크입니다. 두 기사 모두 소속사 퍼뷸러스의 발표를 바탕으로 한 보도입니다.</p>
+    <div class="shows" aria-label="언론 보도">
+      <article class="show">
+        <div class="body"><span class="lab d"><time datetime="2026-07-09">2026.07.09</time> · <cite>한국경제</cite></span><h3>퍼뷸러스, 프랑스 파리 'JAPAN EXPO 2026'서 DJ KKonThat 단독 공연</h3><p>Japan Expo 2026 개막일에 실린 기사. 파리에서 열린 DJ KKonThat 단독 공연 소식.</p><div class="act"><a href="https://www.hankyung.com/article/202607094559O" target="_blank" rel="noopener">한국경제에서 읽기 ↗</a></div></div>
+      </article>
+      <article class="show">
+        <div class="body"><span class="lab d"><time datetime="2026-08-13">2026.08.13</time> · <cite>테크월드(EPNC)</cite></span><h3>퍼뷸러스 캐릭터 IP ‘DJ KKonThat’, ‘Japan Expo Paris 2026’서 4일 연속 공연 성황</h3><p>Japan Expo Paris 2026(7.9–12) 나흘 연속 공연 소식. RYN K가 KKonThat 마스크를 쓰고 라이브 무대에 오른다는 점, K-POP과 클럽 음악, 국악 비트를 섞은 오리지널 음원 구성을 소개.</p><div class="act"><a href="https://www.epnc.co.kr/news/articleView.html?idxno=405531" target="_blank" rel="noopener">테크월드에서 읽기 ↗</a></div></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 06 CONTACT -->
 <section class="s contact" id="contact">
   <div class="wrap">
-    <div class="shead"><span class="lab n">05</span><h2>BOOKING</h2></div>
+    <div class="shead"><span class="lab n">06</span><h2>BOOKING</h2></div>
     <div class="big">BRING THE<br><span class="o">SKULL</span> TO<br>YOUR STAGE</div>
     <a class="mail" href="mailto:info@thepawbulous.com?subject=%EC%84%AD%EC%99%B8%20%EB%AC%B8%EC%9D%98%20%E2%80%93%20DJ%20KKONTHAT&amp;body=%ED%96%89%EC%82%AC%20%EB%82%A0%EC%A7%9C%3A%0A%EB%8F%84%EC%8B%9C%3A%0A%EA%B3%B5%EC%97%B0%EC%9E%A5%EA%B3%BC%20%EA%B7%9C%EB%AA%A8%3A%0A%EC%88%9C%EC%84%9C%EC%99%80%20%EC%85%8B%20%EA%B8%B8%EC%9D%B4%3A%0ALED%20%EC%9B%94%20%EC%9C%A0%EB%AC%B4%3A%0A%EC%98%88%EC%82%B0%3A%0A">info@thepawbulous.com</a>
     <p class="ask">행사 날짜, 도시, 공연장과 규모, 순서와 셋 길이, LED 월 유무를 함께 보내 주시면 더 빨리 답변드립니다. 한국어로 편하게 문의하세요.</p>

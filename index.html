@@ -266,6 +266,12 @@
   .gallery img { width: 100%; height: 100%; object-fit: cover; }
   .gal-cap { display: flex; justify-content: space-between; margin-top: 8px; gap: 10px; }
 
+  /* press */
+  .press-note { font-size: 15px; color: var(--mut); margin: -14px 0 26px; max-width: 760px; }
+  .press-note b { font-family: var(--lab); font-size: 10px; letter-spacing: .16em; color: var(--or); display: block; margin-bottom: 6px; font-weight: 400; }
+  .press .show h3 { font-family: var(--body, inherit); font-weight: 700; font-size: 20px; line-height: 1.35; }
+  .press .show .tr { font-size: 13px; font-style: italic; }
+  .press .show cite { font-style: normal; }
   /* shows */
   .shows { display: grid; gap: 22px; }
   .show { background: var(--panel); border: 1px solid var(--line); }
@@ -363,6 +369,7 @@ document.addEventListener('click',function(e){
     <li><a href="#sound">SOUND</a></li>
     <li><a href="#live">LIVE</a></li>
     <li><a href="#shows">SHOWS</a></li>
+    <li><a href="#press">PRESS</a></li>
   </ul>
   <div class="nr"><a class="lang" href="/ko/" hreflang="ko" lang="ko">한국어</a><a class="btn" href="#contact">BOOK</a></div>
 </nav>
@@ -535,10 +542,26 @@ document.addEventListener('click',function(e){
   </div>
 </section>
 
-<!-- 05 CONTACT -->
+<!-- 05 PRESS -->
+<section class="s press" id="press">
+  <div class="wrap">
+    <div class="shead"><span class="lab n">05</span><h2>PRESS</h2></div>
+    <p class="press-note"><b>PUBLISHED BY THIRD-PARTY MEDIA</b>Coverage by Korean news outlets, linked to the original articles. Both reports are based on announcements by Pawbulous, the artist's management. Headlines are shown in the original Korean.</p>
+    <div class="shows" aria-label="Press coverage">
+      <article class="show" lang="en">
+        <div class="body"><span class="lab d"><time datetime="2026-07-09">9 JUL 2026</time> · <cite>THE KOREA ECONOMIC DAILY</cite></span><h3 lang="ko">퍼뷸러스, 프랑스 파리 'JAPAN EXPO 2026'서 DJ KKonThat 단독 공연</h3><p class="tr">Translated: "Pawbulous stages a solo DJ KKonThat show at Japan Expo 2026 in Paris"</p><p>Report on the solo DJ KKonThat show at Japan Expo 2026 in Paris, published on the festival's opening day.</p><div class="act"><a href="https://www.hankyung.com/article/202607094559O" target="_blank" rel="noopener" hreflang="ko">READ ON HANKYUNG.COM ↗</a></div></div>
+      </article>
+      <article class="show" lang="en">
+        <div class="body"><span class="lab d"><time datetime="2026-08-13">13 AUG 2026</time> · <cite>TECHWORLD (EPNC)</cite></span><h3 lang="ko">퍼뷸러스 캐릭터 IP ‘DJ KKonThat’, ‘Japan Expo Paris 2026’서 4일 연속 공연 성황</h3><p class="tr">Translated: "Pawbulous character IP 'DJ KKonThat' draws crowds four days running at Japan Expo Paris 2026"</p><p>Covers the four-day run at Japan Expo Paris 2026 (9–12 July). Names RYN K as the DJ who performs live in the KKonThat mask, and describes original tracks that mix K-pop, club music and Korean traditional percussion.</p><div class="act"><a href="https://www.epnc.co.kr/news/articleView.html?idxno=405531" target="_blank" rel="noopener" hreflang="ko">READ ON EPNC.CO.KR ↗</a></div></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 06 CONTACT -->
 <section class="s contact" id="contact">
   <div class="wrap">
-    <div class="shead"><span class="lab n">05</span><h2>BOOKING</h2></div>
+    <div class="shead"><span class="lab n">06</span><h2>BOOKING</h2></div>
     <div class="big">BRING THE<br><span class="o">SKULL</span> TO<br>YOUR STAGE</div>
     <a class="mail" href="mailto:info@thepawbulous.com?subject=Booking%20inquiry%20%E2%80%93%20DJ%20KKONTHAT&amp;body=Event%20date%3A%0ACity%20%2F%20country%3A%0AVenue%20%26%20capacity%3A%0ASlot%20%26%20set%20length%3A%0ALED%20wall%20available%3F%3A%0ABudget%3A%0A">info@thepawbulous.com</a>
     <p class="ask">For a quick answer, include the date, city, venue and capacity, slot and set length, and whether there is an LED wall. Replies in English or Korean.</p>
