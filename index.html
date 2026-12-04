@@ -322,6 +322,26 @@
     .dl { grid-template-columns: repeat(3, 1fr); }
   }
 </style>
+<!-- Google Analytics 4 -->
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',region:['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']});
+gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'granted'});
+gtag('js',new Date());
+gtag('config','G-57JXG3425T',{allow_google_signals:false,allow_ad_personalization_signals:false});
+document.addEventListener('click',function(e){
+  var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;
+  var h=a.getAttribute('href'),n,p={link_url:h.split('?')[0],link_text:(a.textContent||'').trim().slice(0,60)};
+  if(h.indexOf('mailto:')===0)n='booking_email_click';
+  else if(h.indexOf('1ZHXURrfCJAh4HNFuK0Xv2PAwZBLZyO5F')>-1)n='epk_pdf_click';
+  else if(h.indexOf('1WhApDjTFc34BaZVAny722ZgFpBkHpmEh')>-1)n='rider_click';
+  else if(h.indexOf('drive.google.com/drive/folders')>-1)n='press_folder_click';
+  else if(a.closest('.social'))n='social_click';
+  else if(/^https?:/.test(h)&&h.indexOf(location.hostname)<0)n='outbound_click';
+  if(n)gtag('event',n,p);
+});
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-57JXG3425T"></script>
 </head>
 <body>
 
