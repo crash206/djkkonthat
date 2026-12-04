@@ -21,6 +21,11 @@
 - Set lengths from 15 to 90 minutes: opening slots, peak-time sets, headline shows
 - Brings its own cue-mapped video content; the venue provides the LED wall
 
+## Press
+Korean news coverage, based on announcements by the artist's management (Pawbulous):
+- [The Korea Economic Daily, 9 Jul 2026](https://www.hankyung.com/article/202607094559O): DJ KKonThat solo show at Japan Expo 2026, Paris
+- [Techworld (EPNC), 13 Aug 2026](https://www.epnc.co.kr/news/articleView.html?idxno=405531): four-day run at Japan Expo Paris 2026; names RYN K as the DJ in the KKonThat mask
+
 ## Booking
 - [Booking email](mailto:info@thepawbulous.com): info@thepawbulous.com
 - [Electronic press kit](https://epk.kkonthat.com/): bio, show history, photos, technical rider and booking contact
