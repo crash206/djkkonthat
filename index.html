@@ -147,11 +147,13 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Michroma&family=Titillium+Web:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Michroma&family=Titillium+Web:wght@400;600;700&display=swap">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Michroma&family=Titillium+Web:wght@400;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Michroma&family=Titillium+Web:wght@400;600;700&display=swap" rel="stylesheet"></noscript>
 <style>
   :root {
     --bg: #070b1f; --bg2: #0c1230; --panel: #111a3d; --line: #223064;
-    --or: #ff4a14; --or2: #ff7a4a; --tx: #f3f5ff; --mut: #9aa4cc;
+    --or: #ff4a14; --or2: #ff7a4a; --orbg: #d93a08; --tx: #f3f5ff; --mut: #9aa4cc;
     --head: 'Big Shoulders Display', sans-serif; --lab: 'Michroma', sans-serif; --body: 'Titillium Web', sans-serif;
     --gut: 20px; --max: 1180px;
   }
@@ -172,7 +174,7 @@
   .nav ul { display: none; list-style: none; gap: 26px; }
   .nav ul a { text-decoration: none; font-family: var(--lab); font-size: 10.5px; letter-spacing: .18em; color: #dfe4ff; }
   .nav ul a:hover { color: var(--or); }
-  .btn { display: inline-flex; align-items: center; gap: 10px; background: var(--or); color: #fff; text-decoration: none; font-family: var(--lab); font-size: 11px; letter-spacing: .16em; padding: 12px 18px; border: 0; cursor: pointer; }
+  .btn { display: inline-flex; align-items: center; gap: 10px; background: var(--orbg); color: #fff; text-decoration: none; font-family: var(--lab); font-size: 11px; letter-spacing: .16em; padding: 12px 18px; border: 0; cursor: pointer; }
   .btn.ghost { background: transparent; border: 1px solid rgba(255,255,255,.6); }
   .btn:hover { filter: brightness(1.1); }
   .nav .btn { padding: 9px 14px; font-size: 10px; }
@@ -184,7 +186,7 @@
   @keyframes drift { from { transform: scale(1.04); } to { transform: scale(1.12) translateY(-1.5%); } }
   .hero::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(7,11,31,.35) 0%, rgba(7,11,31,0) 30%, rgba(7,11,31,.55) 62%, var(--bg) 100%); }
   .hero .in { position: relative; z-index: 2; width: 100%; padding-bottom: 56px; }
-  .hero .kicker { display: inline-block; background: var(--or); padding: 7px 12px; margin-top: 16px; font-size: 10px; }
+  .hero .kicker { display: inline-block; background: var(--orbg); padding: 7px 12px; margin-top: 16px; font-size: 10px; }
   .hero h1 { font-family: var(--head); font-weight: 900; line-height: .82; font-size: clamp(76px, 21vw, 220px); letter-spacing: -.01em; text-shadow: 0 6px 30px rgba(0,0,0,.45); }
   .hero h1 span { display: block; }
   .hero .sub { margin-top: 16px; font-size: 18px; color: #e6e9ff; max-width: 560px; }
@@ -273,7 +275,7 @@
   /* show (av) */
   .av { display: grid; gap: 14px; margin-top: 40px; }
   .av div { border-top: 2px solid var(--or); padding-top: 12px; }
-  .av h4 { font-family: var(--head); font-weight: 900; font-size: 26px; line-height: 1.05; }
+  .av h3 { font-family: var(--head); font-weight: 900; font-size: 26px; line-height: 1.05; }
   .av p { font-size: 15px; color: var(--mut); margin-top: 4px; }
 
   /* contact */
@@ -346,7 +348,7 @@ document.addEventListener('click',function(e){
 <body>
 
 <nav class="nav" id="nav">
-  <a class="logo" href="#top" aria-label="DJ KKONTHAT home"><img src="img/logo.png" alt="KKONTHAT"></a>
+  <a class="logo" href="#top" aria-label="DJ KKONTHAT home"><img src="img/logo.png" alt="KKONTHAT" width="640" height="157"></a>
   <ul>
     <li><a href="#artist">ARTIST</a></li>
     <li><a href="#sound">SOUND</a></li>
@@ -376,6 +378,7 @@ document.addEventListener('click',function(e){
   <span class="credit">Photo: LEAFHOPPER (@leafhopperproject)</span>
 </header>
 
+<main>
 <!-- 01 ARTIST -->
 <section class="s" id="artist">
   <div class="wrap">
@@ -397,9 +400,9 @@ document.addEventListener('click',function(e){
       <div class="stat"><b>15,000</b><span>festival crowd at Global Village, Dubai</span></div>
     </div>
     <div class="av">
-      <div><h4>Character act</h4><p>The KK skull is the show's face on stage, on screen and on merch.</p></div>
-      <div><h4>Cue-mapped visuals</h4><p>Lyric motion, drop FX and story scenes synced to the set. We bring the video, the venue brings the LED wall.</p></div>
-      <div><h4>15 to 90 minutes</h4><p>Opening slots, peak-time sets and full headline shows at 140–158 BPM.</p></div>
+      <div><h3>Character act</h3><p>The KK skull is the show's face on stage, on screen and on merch.</p></div>
+      <div><h3>Cue-mapped visuals</h3><p>Lyric motion, drop FX and story scenes synced to the set. We bring the video, the venue brings the LED wall.</p></div>
+      <div><h3>15 to 90 minutes</h3><p>Opening slots, peak-time sets and full headline shows at 140–158 BPM.</p></div>
     </div>
   </div>
 </section>
@@ -543,6 +546,8 @@ document.addEventListener('click',function(e){
     </div>
   </div>
 </section>
+
+</main>
 
 <footer>
   <div class="wrap">
