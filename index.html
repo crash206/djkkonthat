@@ -147,9 +147,7 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Michroma&family=Titillium+Web:wght@400;600;700&display=swap">
-<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Michroma&family=Titillium+Web:wght@400;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
-<noscript><link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Michroma&family=Titillium+Web:wght@400;600;700&display=swap" rel="stylesheet"></noscript>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Michroma&family=Titillium+Web:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
   :root {
     --bg: #070b1f; --bg2: #0c1230; --panel: #111a3d; --line: #223064;
@@ -186,7 +184,7 @@
   @keyframes drift { from { transform: scale(1.04); } to { transform: scale(1.12) translateY(-1.5%); } }
   .hero::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(7,11,31,.35) 0%, rgba(7,11,31,0) 30%, rgba(7,11,31,.55) 62%, var(--bg) 100%); }
   .hero .in { position: relative; z-index: 2; width: 100%; padding-bottom: 56px; }
-  .hero .kicker { display: inline-block; background: var(--orbg); padding: 7px 12px; margin-top: 16px; font-size: 10px; }
+  .hero .kicker { display: inline-block; background: var(--orbg); color: #fff; padding: 7px 12px; margin-top: 16px; font-size: 10px; }
   .hero h1 { font-family: var(--head); font-weight: 900; line-height: .82; font-size: clamp(76px, 21vw, 220px); letter-spacing: -.01em; text-shadow: 0 6px 30px rgba(0,0,0,.45); }
   .hero h1 span { display: block; }
   .hero .sub { margin-top: 16px; font-size: 18px; color: #e6e9ff; max-width: 560px; }
