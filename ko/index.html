@@ -169,6 +169,13 @@
   .press .show cite { font-style: normal; }
   /* shows */
   .shows { display: grid; gap: 22px; }
+  /* crowd */
+  .crowd { display: grid; gap: 14px; margin-top: 14px; }
+  .crowd blockquote { margin: 0; padding: 16px 18px; border-left: 2px solid var(--or); background: rgba(255,255,255,.03); }
+  .crowd blockquote p { margin: 0; font-size: 17px; line-height: 1.45; }
+  .crowd blockquote .ko { margin-top: 6px; font-size: 13px; opacity: .65; }
+  .crowd footer { margin-top: 10px; font-family: var(--lab); font-size: 10px; letter-spacing: .14em; opacity: .75; }
+  @media (min-width: 900px) { .crowd { grid-template-columns: repeat(2, 1fr); } }
   /* merch */
   .merch-h { margin: 56px 0 14px; font-size: 22px; }
   .merch { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; max-width: 640px; }
@@ -461,6 +468,14 @@ document.addEventListener('click',function(e){
       <article class="show">
         <div class="body"><span class="lab d"><time datetime="2026-08-13">2026.08.13</time> · <cite>테크월드(EPNC)</cite></span><h3>퍼뷸러스 캐릭터 IP ‘DJ KKonThat’, ‘Japan Expo Paris 2026’서 4일 연속 공연 성황</h3><p>Japan Expo Paris 2026(7.9–12) 나흘 연속 공연 소식. RYN K가 KKonThat 마스크를 쓰고 라이브 무대에 오른다는 점, K-POP과 클럽 음악, 국악 비트를 섞은 오리지널 음원 구성을 소개.</p><div class="act"><a href="https://www.epnc.co.kr/news/articleView.html?idxno=405531" target="_blank" rel="noopener">테크월드에서 읽기 ↗</a></div></div>
       </article>
+    </div>
+    <h3 class="merch-h">FROM THE CROWD</h3>
+    <p class="press-note">공연을 본 관객이 인스타그램 스토리에 올린 반응. 원문 그대로 옮김.</p>
+    <div class="crowd" aria-label="Audience reactions">
+      <blockquote lang="en"><p>"what an opener 🔥"</p><p class="ko">오프닝 최고였다</p><footer>@_wenoaa · 바르셀로나 · Razzmatazz, Nov 2026</footer></blockquote>
+      <blockquote lang="en"><p>"Big man 🔥 Thank you @japanexpo_fr for this discovery"</p><p class="ko">새로운 발견, 고마워요 Japan Expo</p><footer>@jeremkot1901 · 파리 · Japan Expo, Jul 2026</footer></blockquote>
+      <blockquote lang="en"><p>"Then an awesome DJ came out and totally pumped up the energy with the songs they played"</p><p class="ko">멋진 DJ가 나와서 선곡으로 분위기를 완전히 끌어올렸다</p><footer>@lee_pani · 두바이 · Global Village, Nov 2025</footer></blockquote>
+      <blockquote lang="en"><p>"Next stage Coachella?"</p><p class="ko">다음 무대는 코첼라?</p><footer>@don.salvatore13 · 파리 · Japan Expo, Jul 2026</footer></blockquote>
     </div>
     <h3 class="merch-h">OFFICIAL MERCHANDISE</h3>
     <p class="press-note">음악과 공연을 넘어, DJ KKONTHAT은 캐릭터를 패션과 굿즈로 확장하고 있습니다. 시그니처 캐릭터 의류와 핸드메이드 스테이트먼트 피스로 구성된 공식 컬렉션.</p>

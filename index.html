@@ -287,6 +287,13 @@
   .press .show cite { font-style: normal; }
   /* shows */
   .shows { display: grid; gap: 22px; }
+  /* crowd */
+  .crowd { display: grid; gap: 14px; margin-top: 14px; }
+  .crowd blockquote { margin: 0; padding: 16px 18px; border-left: 2px solid var(--or); background: rgba(255,255,255,.03); }
+  .crowd blockquote p { margin: 0; font-size: 17px; line-height: 1.45; }
+  .crowd blockquote .ko { margin-top: 6px; font-size: 13px; opacity: .65; }
+  .crowd footer { margin-top: 10px; font-family: var(--lab); font-size: 10px; letter-spacing: .14em; opacity: .75; }
+  @media (min-width: 900px) { .crowd { grid-template-columns: repeat(2, 1fr); } }
   /* merch */
   .merch-h { margin: 56px 0 14px; font-size: 22px; }
   .merch { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; max-width: 640px; }
@@ -579,6 +586,14 @@ document.addEventListener('click',function(e){
       <article class="show" lang="en">
         <div class="body"><span class="lab d"><time datetime="2026-08-13">13 AUG 2026</time> · <cite>TECHWORLD (EPNC)</cite></span><h3 lang="ko">퍼뷸러스 캐릭터 IP ‘DJ KKonThat’, ‘Japan Expo Paris 2026’서 4일 연속 공연 성황</h3><p class="tr">Translated: "Pawbulous character IP 'DJ KKonThat' draws crowds four days running at Japan Expo Paris 2026"</p><p>Covers the four-day run at Japan Expo Paris 2026 (9–12 July). Names RYN K as the DJ who performs live in the KKonThat mask, and describes original tracks that mix K-pop, club music and Korean traditional percussion.</p><div class="act"><a href="https://www.epnc.co.kr/news/articleView.html?idxno=405531" target="_blank" rel="noopener" hreflang="ko">READ ON EPNC.CO.KR ↗</a></div></div>
       </article>
+    </div>
+    <h3 class="merch-h">FROM THE CROWD</h3>
+    <p class="press-note">What people in the crowd posted to their Instagram stories after the shows, quoted as written.</p>
+    <div class="crowd" aria-label="Audience reactions">
+      <blockquote lang="en"><p>"what an opener 🔥"</p><footer>@_wenoaa · BARCELONA · Razzmatazz, Nov 2026</footer></blockquote>
+      <blockquote lang="en"><p>"Big man 🔥 Thank you @japanexpo_fr for this discovery"</p><footer>@jeremkot1901 · PARIS · Japan Expo, Jul 2026</footer></blockquote>
+      <blockquote lang="en"><p>"Then an awesome DJ came out and totally pumped up the energy with the songs they played"</p><footer>@lee_pani · DUBAI · Global Village, Nov 2025</footer></blockquote>
+      <blockquote lang="en"><p>"Next stage Coachella?"</p><footer>@don.salvatore13 · PARIS · Japan Expo, Jul 2026</footer></blockquote>
     </div>
     <h3 class="merch-h">OFFICIAL MERCHANDISE</h3>
     <p class="press-note">Beyond music and live shows, DJ KKONTHAT carries its character into fashion and merchandise. The official collection features signature character apparel and handmade statement pieces.</p>
