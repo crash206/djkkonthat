@@ -288,14 +288,16 @@
   /* shows */
   .shows { display: grid; gap: 22px; }
   /* crowd */
-  .crowd { display: grid; gap: 14px; margin-top: 14px; }
-  .crowd blockquote { margin: 0; padding: 16px 18px; border-left: 2px solid var(--or); background: rgba(255,255,255,.03); }
-  .crowd blockquote p { margin: 0; font-size: 17px; line-height: 1.45; }
-  .crowd blockquote .ko { margin-top: 6px; font-size: 13px; opacity: .65; }
-  .crowd footer { margin-top: 10px; font-family: var(--lab); font-size: 10px; letter-spacing: .14em; opacity: .75; }
-  @media (min-width: 900px) { .crowd { grid-template-columns: repeat(2, 1fr); } }
+  .crowd { display: grid; gap: 10px; }
+  .crowd blockquote { margin: 0; padding: 14px 16px 12px; border-left: 3px solid var(--or); background: rgba(255,255,255,.035); display: flex; flex-direction: column; justify-content: space-between; }
+  .crowd blockquote p { margin: 0; font-family: var(--head); font-weight: 700; font-size: 26px; line-height: 1.1; text-transform: uppercase; letter-spacing: .01em; }
+  .crowd blockquote .ko { margin-top: 6px; font-family: var(--body); font-weight: 400; font-size: 13px; line-height: 1.4; text-transform: none; color: var(--mut); }
+  .crowd footer { margin-top: 10px; font-family: var(--lab); font-size: 9.5px; letter-spacing: .14em; color: var(--mut); }
+  @media (min-width: 640px) { .crowd { grid-template-columns: repeat(2, 1fr); } }
+  @media (min-width: 820px) { .press .shows { grid-template-columns: repeat(2, 1fr); } }
   /* merch */
-  .merch-h { margin: 56px 0 14px; font-size: 22px; }
+  .merch-h { margin: 52px 0 10px; padding-top: 26px; border-top: 1px solid rgba(255,255,255,.1); font-family: var(--lab); font-weight: 400; font-size: 11px; letter-spacing: .18em; color: var(--or); }
+  .merch-h + .press-note { margin: 0 0 20px; }
   .merch { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; max-width: 640px; }
   .merch figure { margin: 0; }
   .merch img { width: 100%; height: auto; aspect-ratio: 3/4; object-fit: cover; display: block; background: #111; }
@@ -578,7 +580,7 @@ document.addEventListener('click',function(e){
 <section class="s press" id="press">
   <div class="wrap">
     <div class="shead"><span class="lab n">05</span><h2>PRESS &amp; IP</h2></div>
-    <p class="press-note"><b>PUBLISHED BY THIRD-PARTY MEDIA</b>Coverage by Korean news outlets, linked to the original articles. Both reports are based on announcements by Pawbulous, the artist's management. Headlines are shown in the original Korean.</p>
+    <p class="press-note"><b>PRESS · PUBLISHED BY THIRD-PARTY MEDIA</b>Coverage by Korean news outlets, linked to the original articles. Both reports are based on announcements by Pawbulous, the artist's management. Headlines are shown in the original Korean.</p>
     <div class="shows" aria-label="Press coverage">
       <article class="show" lang="en">
         <div class="body"><span class="lab d"><time datetime="2026-07-09">9 JUL 2026</time> · <cite>THE KOREA ECONOMIC DAILY</cite></span><h3 lang="ko">퍼뷸러스, 프랑스 파리 'JAPAN EXPO 2026'서 DJ KKonThat 단독 공연</h3><p class="tr">Translated: "Pawbulous stages a solo DJ KKonThat show at Japan Expo 2026 in Paris"</p><p>Report on the solo DJ KKonThat show at Japan Expo 2026 in Paris, published on the festival's opening day.</p><div class="act"><a href="https://www.hankyung.com/article/202607094559O" target="_blank" rel="noopener" hreflang="ko">READ ON HANKYUNG.COM ↗</a></div></div>
