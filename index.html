@@ -287,6 +287,14 @@
   .press .show cite { font-style: normal; }
   /* shows */
   .shows { display: grid; gap: 22px; }
+  /* merch */
+  .merch-h { margin: 56px 0 14px; font-size: 22px; }
+  .merch { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; max-width: 640px; }
+  .merch figure { margin: 0; }
+  .merch img { width: 100%; aspect-ratio: 4/5; object-fit: cover; display: block; background: #111; }
+  .merch-act { margin-top: 18px; font-family: var(--lab); font-size: 10px; letter-spacing: .14em; }
+  .merch-act a { color: var(--or2); text-decoration: none; border-bottom: 1px solid var(--or2); padding-bottom: 2px; }
+  .merch figcaption { margin-top: 10px; font-family: var(--lab); font-size: 11px; letter-spacing: .12em; }
   .show { background: var(--panel); border: 1px solid var(--line); }
   .show .body { padding: 16px 18px 20px; }
   .show .d { color: var(--or); font-size: 10px; }
@@ -382,7 +390,7 @@ document.addEventListener('click',function(e){
     <li><a href="#sound">SOUND</a></li>
     <li><a href="#live">LIVE</a></li>
     <li><a href="#shows">SHOWS</a></li>
-    <li><a href="#press">PRESS</a></li>
+    <li><a href="#press">PRESS &amp; IP</a></li>
   </ul>
   <div class="nr"><a class="lang" href="/ko/" hreflang="ko" lang="ko">한국어</a><a class="btn" href="#contact">BOOK</a></div>
 </nav>
@@ -562,7 +570,7 @@ document.addEventListener('click',function(e){
 <!-- 05 PRESS -->
 <section class="s press" id="press">
   <div class="wrap">
-    <div class="shead"><span class="lab n">05</span><h2>PRESS</h2></div>
+    <div class="shead"><span class="lab n">05</span><h2>PRESS &amp; IP</h2></div>
     <p class="press-note"><b>PUBLISHED BY THIRD-PARTY MEDIA</b>Coverage by Korean news outlets, linked to the original articles. Both reports are based on announcements by Pawbulous, the artist's management. Headlines are shown in the original Korean.</p>
     <div class="shows" aria-label="Press coverage">
       <article class="show" lang="en">
@@ -572,6 +580,13 @@ document.addEventListener('click',function(e){
         <div class="body"><span class="lab d"><time datetime="2026-08-13">13 AUG 2026</time> · <cite>TECHWORLD (EPNC)</cite></span><h3 lang="ko">퍼뷸러스 캐릭터 IP ‘DJ KKonThat’, ‘Japan Expo Paris 2026’서 4일 연속 공연 성황</h3><p class="tr">Translated: "Pawbulous character IP 'DJ KKonThat' draws crowds four days running at Japan Expo Paris 2026"</p><p>Covers the four-day run at Japan Expo Paris 2026 (9–12 July). Names RYN K as the DJ who performs live in the KKonThat mask, and describes original tracks that mix K-pop, club music and Korean traditional percussion.</p><div class="act"><a href="https://www.epnc.co.kr/news/articleView.html?idxno=405531" target="_blank" rel="noopener" hreflang="ko">READ ON EPNC.CO.KR ↗</a></div></div>
       </article>
     </div>
+    <h3 class="merch-h">OFFICIAL MERCHANDISE</h3>
+    <p class="press-note"><b>DJ KKONTHAT CHARACTER IP</b>Apparel and accessories built on the character, sold online and at shows.</p>
+    <div class="merch" aria-label="Official merchandise">
+      <figure><img src="img/merch_longsleeve.jpg" alt="DJ KKONTHAT black long sleeve tee with crown box logo, worn" loading="lazy" width="720" height="900"><figcaption>LONG SLEEVE TEE · BLACK CROWN BOX LOGO</figcaption></figure>
+      <figure><img src="img/merch_snapback.jpg" alt="Purple DJ KKONTHAT snapback with pink embroidered logo" loading="lazy" width="720" height="900"><figcaption>KKONTHAT SNAPBACK · EMBROIDERED</figcaption></figure>
+    </div>
+    <div class="act merch-act"><a href="https://rynstuff-shop.fourthwall.com/" target="_blank" rel="noopener">OFFICIAL STORE ↗</a></div>
   </div>
 </section>
 
