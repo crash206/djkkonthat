@@ -288,12 +288,12 @@
   /* shows */
   .shows { display: grid; gap: 22px; }
   /* crowd */
-  .crowd { display: grid; gap: 10px; }
-  .crowd blockquote { margin: 0; padding: 14px 16px 12px; border-left: 3px solid var(--or); background: rgba(255,255,255,.035); display: flex; flex-direction: column; justify-content: space-between; }
-  .crowd blockquote p { margin: 0; font-family: var(--head); font-weight: 700; font-size: 26px; line-height: 1.1; text-transform: uppercase; letter-spacing: .01em; }
-  .crowd blockquote .ko { margin-top: 6px; font-family: var(--body); font-weight: 400; font-size: 13px; line-height: 1.4; text-transform: none; color: var(--mut); }
-  .crowd footer { margin-top: 10px; font-family: var(--lab); font-size: 9.5px; letter-spacing: .14em; color: var(--mut); }
-  @media (min-width: 640px) { .crowd { grid-template-columns: repeat(2, 1fr); } }
+  .crowd { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
+  .crowd blockquote { margin: 0; padding: 12px 12px 10px; border-left: 3px solid var(--or); background: rgba(255,255,255,.035); display: flex; flex-direction: column; justify-content: space-between; }
+  .crowd blockquote p { margin: 0; font-family: var(--head); font-weight: 700; font-size: 19px; line-height: 1.1; text-transform: uppercase; letter-spacing: .01em; overflow-wrap: anywhere; }
+  .crowd blockquote .ko { margin-top: 5px; font-family: var(--body); font-weight: 400; font-size: 12px; line-height: 1.35; text-transform: none; color: var(--mut); }
+  .crowd footer { margin-top: 8px; font-family: var(--lab); font-size: 8.5px; letter-spacing: .12em; color: var(--mut); overflow-wrap: anywhere; }
+  @media (min-width: 900px) { .crowd { grid-template-columns: repeat(4, 1fr); gap: 10px; } .crowd blockquote p { font-size: 21px; } }
   @media (min-width: 820px) { .press .shows { grid-template-columns: repeat(2, 1fr); } }
   /* merch */
   .merch-h { margin: 52px 0 10px; padding-top: 26px; border-top: 1px solid rgba(255,255,255,.1); font-family: var(--lab); font-weight: 400; font-size: 11px; letter-spacing: .18em; color: var(--or); }
@@ -592,10 +592,14 @@ document.addEventListener('click',function(e){
     <h3 class="merch-h">FROM THE CROWD</h3>
     <p class="press-note">What people in the crowd posted to their Instagram stories after the shows, quoted as written.</p>
     <div class="crowd" aria-label="Audience reactions">
-      <blockquote lang="en"><p>"what an opener 🔥"</p><footer>@_wenoaa · BARCELONA · Razzmatazz, Nov 2026</footer></blockquote>
-      <blockquote lang="en"><p>"Big man 🔥 Thank you @japanexpo_fr for this discovery"</p><footer>@jeremkot1901 · PARIS · Japan Expo, Jul 2026</footer></blockquote>
-      <blockquote lang="en"><p>"Then an awesome DJ came out and totally pumped up the energy with the songs they played"</p><footer>@lee_pani · DUBAI · Global Village, Nov 2025</footer></blockquote>
-      <blockquote lang="en"><p>"Next stage Coachella?"</p><footer>@don.salvatore13 · PARIS · Japan Expo, Jul 2026</footer></blockquote>
+      <blockquote lang="en"><p>"what an opener 🔥"</p><footer>@_wenoaa · BARCELONA</footer></blockquote>
+      <blockquote lang="en"><p>"Big man 🔥 Thank you @japanexpo_fr for this discovery"</p><footer>@jeremkot1901 · PARIS</footer></blockquote>
+      <blockquote lang="en"><p>"An awesome DJ came out and totally pumped up the energy"</p><footer>@lee_pani · DUBAI</footer></blockquote>
+      <blockquote lang="en"><p>"INCREDIBLE!"</p><footer>@_miiriiii · BARCELONA</footer></blockquote>
+      <blockquote lang="fr"><p>"Et en plus il est chaud!"</p><footer>@maximeducornet · PARIS</footer></blockquote>
+      <blockquote lang="en"><p>"THE BEST ✨"</p><footer>@its_himiyaa · DUBAI</footer></blockquote>
+      <blockquote lang="en"><p>"I was just enjoying the set, it was amazing"</p><footer>@nvrmnd.exe · BARCELONA</footer></blockquote>
+      <blockquote lang="en"><p>"Next stage Coachella?"</p><footer>@don.salvatore13 · PARIS</footer></blockquote>
     </div>
     <h3 class="merch-h">OFFICIAL MERCHANDISE</h3>
     <p class="press-note">Beyond music and live shows, DJ KKONTHAT carries its character into fashion and merchandise. The official collection features signature character apparel and handmade statement pieces.</p>
